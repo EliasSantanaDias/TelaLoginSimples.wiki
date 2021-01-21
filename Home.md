@@ -10,3 +10,4 @@
 
 ***
 [Clique aqui](https://www.google.com/search?q=tradutor&oq=tradutor&aqs=chrome.0.69i59j0j0i395i433j0i395j0i395i433j0i395l3.1549j1j15&sourceid=chrome&ie=UTF-8)
+
